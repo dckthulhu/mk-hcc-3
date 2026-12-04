@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harambee Consulting Collective | Leadership, HR &amp; Culture</title>
+    <meta name="description" content="Harambee Consulting Collective partners with organisations to build adaptive cultures, strengthen leadership, and design human-centred workplaces.">
+
+    <!-- Fonts: Merriweather + Mulish + Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700&family=Mulish:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Icons & Styling -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="assets/css/site-updates.css">
+    <noscript><link rel="stylesheet" href="assets/css/no-script.css"></noscript>
+
+    <!-- Scripts: GSAP & Lenis Smooth Scroll -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.19/bundled/lenis.min.js"></script>
+</head>
+<body class="home-page">
+
+    <!-- Header Navigation with Hand-Drawn Calligraphic Underlines -->
+    <header class="header" id="header">
+        <div class="header-container">
+            <a href="index.html" class="logo" aria-label="Harambee Consulting Collective Home">
+                <img src="Logo Header.png" alt="Harambee Consulting Collective Logo" class="logo-img">
+            </a>
+
+            <nav class="header-nav" aria-label="Primary Navigation">
+                <a href="index.html" aria-current="page">Home</a>
+                <div class="nav-dropdown">
+                    <a href="services/index.html" class="nav-dropdown-trigger">
+                        <span>Solutions</span>
+                    </a>
+                    <div class="nav-submenu">
+                        <a href="services/organisational-development.html">Organisational Development</a>
+                        <a href="services/leadership-development-coaching.html">Leadership &amp; Team Development</a>
+                        <a href="services/leadership-development-coaching.html#coaching">Coaching</a>
+                        <a href="services/strategic-human-resources.html">Strategic Human Resources</a>
+                        <a href="services/first-nations-entrepreneurs.html">First Nations Entrepreneurs</a>
+                    </div>
+                </div>
+                <a href="about/index.html">About</a>
+                <a href="team/index.html">Team</a>
+                <a href="contact/index.html">Contact</a>
+                <a href="subscribe/index.html">Subscribe</a>
+            </nav>
+
+            <div class="header-actions">
+                <a href="https://www.linkedin.com/company/monicakander/?viewAsMember=true" target="_blank" rel="noreferrer" class="social-icon" aria-label="LinkedIn Profile">
+                    <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+                </a>
+                <a href="https://outlook.office.com/book/MonicaKanderBookaCoachingSession@monicakander.com/" target="_blank" rel="noreferrer" class="btn btn-primary">
+                    <span>Book a Call</span>
+                    <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                </a>
+                <button class="mobile-menu-toggle" aria-label="Toggle Navigation Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <main id="main-content" tabindex="-1">
+        <!-- Hero Section -->
+        <section class="hero" id="hero">
+            <div class="hero-bg" style="background-image: url('Old Website Docs and Photos/Banner-HP-Hands.jpg');"></div>
+            <div class="hero-overlay"></div>
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="hero-eyebrow animate-up">Harambee Consulting Collective</span>
+                    <h1 class="hero-title animate-up">Where Strategy, People and Leadership Come Together</h1>
+                    <p class="hero-text animate-up">A good strategy is hard to put into practice when teams are pulling in different directions. At <button type="button" class="harambee-meaning-trigger" aria-expanded="false" aria-controls="harambee-meaning">Harambee</button> Consulting Collective, we bring strategic HR, organisational development and leadership together so people can do the work the strategy calls for.</p>
+                    <div id="harambee-meaning" class="harambee-meaning" role="region" aria-labelledby="meaning-title" hidden data-lenis-prevent>
+                        <button type="button" class="meaning-close" aria-label="Close the meaning of Harambee">&times;</button>
+                        <h2 id="meaning-title">All pull together.</h2>
+                        <p>Harambee means &ldquo;all pull together&rdquo; in Swahili. It speaks to our heritage, our philosophy, and the way we work: collaboratively, intentionally, and always with people at the centre.</p>
+                        <p>Our approach is also grounded in the spirit of Ubuntu: &ldquo;I am because we are&rdquo;. We believe the strongest organisations are those where people, purpose, and performance move forward together.</p>
+                    </div>
+                    <div class="hero-actions animate-up">
+                        <a href="services/index.html" class="btn btn-primary">
+                            <span>Explore Our Solutions</span>
+                            <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                        </a>
+                        <a href="about/index.html" class="btn btn-outline">
+                            <span>Our Story</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Boomerang Curved Section Divider with Continuous Whispy Wind Strands -->
+            <div class="boomerang-divider-wrapper boomerang-divider-bottom" aria-hidden="true">
+                <svg class="boomerang-svg" viewBox="0 0 1440 120" preserveAspectRatio="none">
+                    <!-- Whispy Wind Currents -->
+                    <path class="boomerang-wind-strand-1" d="M0,8 C280,95 590,130 920,55 C1180,20 1360,6 1440,0" />
+                    <path class="boomerang-wind-strand-2" d="M0,18 C350,118 630,105 860,78 C1120,45 1310,25 1440,10" />
+                    <path class="boomerang-wind-strand-3" d="M0,0 C220,70 510,112 840,88 C1200,48 1380,18 1440,4" />
+                    <path class="boomerang-wind-strand-4" d="M0,28 C300,125 580,122 880,72 C1150,30 1330,12 1440,18" />
+                    <!-- Primary Boomerang Crest -->
+                    <path class="boomerang-accent-path-glow" d="M0,0 C320,105 560,118 890,70 C1160,32 1340,12 1440,0" />
+                    <path class="boomerang-accent-path" d="M0,0 C320,105 560,118 890,70 C1160,32 1340,12 1440,0" />
+                    <path class="fill-trusted" d="M0,0 C320,105 560,118 890,70 C1160,32 1340,12 1440,0 L1440,120 L0,120 Z" />
+                </svg>
+            </div>
+        </section>
+
+        <!-- Partner logos -->
+        <section class="trusted" id="trusted">
+            <div class="container text-center">
+                <div class="trusted-header fade-in-up">
+                    <div class="trusted-heading">
+                        <h2>Our Partnerships</h2>
+                        <button type="button" class="marquee-toggle" id="partner-logo-motion" aria-controls="partner-logo-strip" hidden>
+                            <i class="fas fa-pause" aria-hidden="true"></i>
+                            <i class="fas fa-play" aria-hidden="true"></i>
+                            <span class="marquee-toggle-label">Pause logos</span>
+                        </button>
+                    </div>
+                    <p>Organisations we&rsquo;ve worked with across business, government and community.</p>
+                </div>
+            </div>
+
+            <div class="marquee-container fade-in-up" id="partner-logo-strip" role="region" aria-label="Partner logos" tabindex="0" data-lenis-prevent>
+                <div class="marquee-content">
+                    <div class="marquee-item"><span class="partner-logo" style="--mark-width:89.207%;--mark-x:5.396%;--mark-y:3.913%"><img src="assets/images/partners/dec-2026/main-roads-western-australia.png" alt="Main Roads Western Australia" width="400" height="200" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item"><span class="partner-logo" style="--mark-width:82.374%;--mark-x:8.813%;--mark-y:24.06%"><img src="assets/images/partners/dec-2026/forest-products-commission.jpeg" alt="Forest Products Commission" width="432" height="131" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item"><span class="partner-logo" style="--mark-width:87.56%;--mark-x:6.22%;--mark-y:25.597%"><img src="assets/images/partners/dec-2026/drillcube.png" alt="Drillcube" width="272" height="73" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item"><span class="partner-logo" style="--mark-width:66.69%;--mark-x:16.655%;--mark-y:17.96%"><img src="assets/images/partners/dec-2026/banjima.png" alt="Banjima Native Title Aboriginal Corporation" width="281" height="130" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item"><span class="partner-logo" style="--mark-width:37.963%;--mark-x:31.019%;--mark-y:10.577%"><img src="assets/images/partners/dec-2026/bethanie.jpeg" alt="Bethanie" width="153" height="153" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item"><span class="partner-logo" style="--mark-width:70.11%;--mark-x:14.127%;--mark-y:-17.468%"><img src="assets/images/partners/dec-2026/icl-industries.png" alt="ICL Industries" width="300" height="288" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item"><span class="partner-logo" style="--mark-width:292.023%;--mark-x:-98.202%;--mark-y:-93.288%"><img src="assets/images/partners/dec-2026/rand-mining.jpeg" alt="Rand Mining Ltd" width="800" height="380" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item"><span class="partner-logo" style="--mark-width:52.972%;--mark-x:22.455%;--mark-y:0.675%"><img src="assets/images/partners/dec-2026/iconic-catering.png" alt="Iconic Catering" width="300" height="288" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item"><span class="partner-logo" style="--mark-width:70.005%;--mark-x:14.502%;--mark-y:8.85%"><img src="assets/images/partners/dec-2026/tribune-resources.jpeg" alt="Tribune Resources" width="212" height="125" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item"><span class="partner-logo" style="--mark-width:95.971%;--mark-x:0.747%;--mark-y:21.041%"><img src="assets/images/partners/dec-2026/next-site.jpeg" alt="Next Site" width="265" height="77" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item"><span class="partner-logo" style="--mark-width:93.769%;--mark-x:3.963%;--mark-y:15.977%"><img src="assets/images/partners/dec-2026/meits.png" alt="MEITS" width="166" height="52" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item"><span class="partner-logo" style="--mark-width:99.886%;--mark-x:-0.961%;--mark-y:10.492%"><img src="assets/images/partners/dec-2026/performance-science.jpeg" alt="Performance Science" width="638" height="238" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item"><span class="partner-logo" style="--mark-width:80.266%;--mark-x:9.867%;--mark-y:23.379%"><img src="assets/images/partners/dec-2026/oci-global.png" alt="OCI Global" width="191" height="61" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item"><span class="partner-logo" style="--mark-width:98.561%;--mark-x:0.72%;--mark-y:30.089%"><img src="assets/images/partners/dec-2026/ilex-ltd.png" alt="Ilex Ltd" width="293" height="55" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item"><span class="partner-logo" style="--mark-width:113.86%;--mark-x:-7.991%;--mark-y:16.585%"><img src="assets/images/partners/dec-2026/echo-resources.png" alt="Echo Resources" width="322" height="90" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item"><span class="partner-logo" style="--mark-width:73.338%;--mark-x:18.184%;--mark-y:-1.967%"><img src="assets/images/partners/dec-2026/focus-minerals.png" alt="Focus Minerals" width="340" height="228" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item"><span class="partner-logo" style="--mark-width:70.386%;--mark-x:14.69%;--mark-y:6.144%"><img src="assets/images/partners/dec-2026/silver-mountain-mining.png" alt="Silver Mountain Mining" width="300" height="180" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item"><span class="partner-logo" style="--mark-width:68.487%;--mark-x:15.756%;--mark-y:16.117%"><img src="assets/images/partners/dec-2026/eagle-mountain-mining.png" alt="Eagle Mountain Mining" width="212" height="98" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item"><span class="partner-logo" style="--mark-width:66.602%;--mark-x:18.253%;--mark-y:2.738%"><img src="assets/images/partners/dec-2026/fmg.jpeg" alt="Fortescue Metals Group" width="300" height="200" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item"><span class="partner-logo" style="--mark-width:69.368%;--mark-x:15.199%;--mark-y:19.093%"><img src="assets/images/partners/dec-2026/uon.jpeg" alt="UON" width="296" height="127" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item"><span class="partner-logo" style="--mark-width:106.434%;--mark-x:-3.394%;--mark-y:-38.128%"><img src="assets/images/partners/dec-2026/regis-resources.jpeg" alt="Regis Resources" width="301" height="241" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item"><span class="partner-logo" style="--mark-width:91.83%;--mark-x:2.545%;--mark-y:25.924%"><img src="assets/images/partners/dec-2026/trakka-mining-services.png" alt="Trakka Mining Services" width="507" height="128" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item"><span class="partner-logo" style="--mark-width:90.262%;--mark-x:5.093%;--mark-y:26.799%"><img src="assets/images/partners/dec-2026/wonbon.jpeg" alt="Wonbon" width="202" height="49" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item"><span class="partner-logo" style="--mark-width:79.848%;--mark-x:9.97%;--mark-y:19.486%"><img src="assets/images/partners/dec-2026/ibn.png" alt="IBN" width="375" height="138" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item"><span class="partner-logo" style="--mark-width:48.81%;--mark-x:25.595%;--mark-y:10.577%"><img src="assets/images/partners/dec-2026/ecu-australia.png" alt="Edith Cowan University" width="252" height="196" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item"><span class="partner-logo" style="--mark-width:40.394%;--mark-x:30.644%;--mark-y:5.528%"><img src="assets/images/partners/dec-2026/dogs-refuge-home.png" alt="Dogs' Refuge Home" width="216" height="228" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item"><span class="partner-logo" style="--mark-width:37.963%;--mark-x:31.019%;--mark-y:10.577%"><img src="assets/images/partners/dec-2026/bon.jpeg" alt="BON" width="158" height="158" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item"><span class="partner-logo" style="--mark-width:85.746%;--mark-x:9.271%;--mark-y:19.428%"><img src="assets/images/partners/dec-2026/pregnancy-to-parenthood.png" alt="Pregnancy to Parenthood" width="300" height="109" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item"><span class="partner-logo" style="--mark-width:99.642%;--mark-x:0.737%;--mark-y:10.232%"><img src="assets/images/partners/dec-2026/panoramic-resources.jpeg" alt="Panoramic Resources" width="268" height="105" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item"><span class="partner-logo" style="--mark-width:79.049%;--mark-x:10.476%;--mark-y:18.224%"><img src="assets/images/partners/dec-2026/australian-niugini-services.jpeg" alt="Australian Niugini Services" width="186" height="72" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item"><span class="partner-logo" style="--mark-width:98.541%;--mark-x:-0.228%;--mark-y:25.025%"><img src="assets/images/partners/dec-2026/reach-lx.png" alt="Reach LX" width="463" height="110" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item"><span class="partner-logo" style="--mark-width:90.169%;--mark-x:4.738%;--mark-y:27.419%"><img src="assets/images/partners/dec-2026/kpac.png" alt="KPAC" width="763" height="178" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item"><span class="partner-logo" style="--mark-width:132.699%;--mark-x:-15.541%;--mark-y:9.247%"><img src="assets/images/partners/dec-2026/encounter.png" alt="Encounter" width="328" height="103" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item"><span class="partner-logo" style="--mark-width:103.97%;--mark-x:-2.229%;--mark-y:23.895%"><img src="assets/images/partners/dec-2026/srk-consulting.png" alt="SRK Consulting" width="426" height="93" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item"><span class="partner-logo" style="--mark-width:89.815%;--mark-x:5.093%;--mark-y:26.683%"><img src="assets/images/partners/dec-2026/wa-demirs.png" alt="WA Department of Energy, Mines, Industry Regulation and Safety" width="220" height="55" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item"><span class="partner-logo" style="--mark-width:52.642%;--mark-x:23.679%;--mark-y:10.577%"><img src="assets/images/partners/dec-2026/hope-community-services.png" alt="Hope Community Services" width="312" height="225" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item"><span class="partner-logo" style="--mark-width:69.561%;--mark-x:15.517%;--mark-y:-50.225%"><img src="assets/images/partners/dec-2026/wedgetail.png" alt="Wedgetail" width="351" height="528" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item"><span class="partner-logo" style="--mark-width:89.815%;--mark-x:5.093%;--mark-y:26.61%"><img src="assets/images/partners/dec-2026/metisphere.png" alt="Metisphere" width="319" height="80" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item marquee-item-text"><span class="partner-wordmark"><strong>Gundaring</strong><span>Aboriginal Corporation</span><small>ORIC Reg 9340</small></span></div>
+                    <div class="marquee-item"><span class="partner-logo" style="--mark-width:74.022%;--mark-x:13.449%;--mark-y:20.398%"><img src="assets/images/partners/dec-2026/juniper.png" alt="Juniper" width="161" height="62" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item"><span class="partner-logo" style="--mark-width:90.62%;--mark-x:5.093%;--mark-y:35.152%"><img src="assets/images/partners/dec-2026/nittetsu-mining.png" alt="Nittetsu Mining" width="450" height="71" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item"><span class="partner-logo" style="--mark-width:89.815%;--mark-x:5.093%;--mark-y:0.956%"><img src="assets/images/partners/dec-2026/wa-dwer.jpg" alt="WA Department of Water and Environmental Regulation" width="1200" height="630" loading="lazy" decoding="async"></span></div>
+
+                    <!-- The second run repeats the same slots for a seamless loop. -->
+                    <div class="marquee-item" aria-hidden="true"><span class="partner-logo" style="--mark-width:89.207%;--mark-x:5.396%;--mark-y:3.913%"><img src="assets/images/partners/dec-2026/main-roads-western-australia.png" alt="" width="400" height="200" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item" aria-hidden="true"><span class="partner-logo" style="--mark-width:82.374%;--mark-x:8.813%;--mark-y:24.06%"><img src="assets/images/partners/dec-2026/forest-products-commission.jpeg" alt="" width="432" height="131" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item" aria-hidden="true"><span class="partner-logo" style="--mark-width:87.56%;--mark-x:6.22%;--mark-y:25.597%"><img src="assets/images/partners/dec-2026/drillcube.png" alt="" width="272" height="73" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item" aria-hidden="true"><span class="partner-logo" style="--mark-width:66.69%;--mark-x:16.655%;--mark-y:17.96%"><img src="assets/images/partners/dec-2026/banjima.png" alt="" width="281" height="130" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item" aria-hidden="true"><span class="partner-logo" style="--mark-width:37.963%;--mark-x:31.019%;--mark-y:10.577%"><img src="assets/images/partners/dec-2026/bethanie.jpeg" alt="" width="153" height="153" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item" aria-hidden="true"><span class="partner-logo" style="--mark-width:70.11%;--mark-x:14.127%;--mark-y:-17.468%"><img src="assets/images/partners/dec-2026/icl-industries.png" alt="" width="300" height="288" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item" aria-hidden="true"><span class="partner-logo" style="--mark-width:292.023%;--mark-x:-98.202%;--mark-y:-93.288%"><img src="assets/images/partners/dec-2026/rand-mining.jpeg" alt="" width="800" height="380" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item" aria-hidden="true"><span class="partner-logo" style="--mark-width:52.972%;--mark-x:22.455%;--mark-y:0.675%"><img src="assets/images/partners/dec-2026/iconic-catering.png" alt="" width="300" height="288" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item" aria-hidden="true"><span class="partner-logo" style="--mark-width:70.005%;--mark-x:14.502%;--mark-y:8.85%"><img src="assets/images/partners/dec-2026/tribune-resources.jpeg" alt="" width="212" height="125" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item" aria-hidden="true"><span class="partner-logo" style="--mark-width:95.971%;--mark-x:0.747%;--mark-y:21.041%"><img src="assets/images/partners/dec-2026/next-site.jpeg" alt="" width="265" height="77" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item" aria-hidden="true"><span class="partner-logo" style="--mark-width:93.769%;--mark-x:3.963%;--mark-y:15.977%"><img src="assets/images/partners/dec-2026/meits.png" alt="" width="166" height="52" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item" aria-hidden="true"><span class="partner-logo" style="--mark-width:99.886%;--mark-x:-0.961%;--mark-y:10.492%"><img src="assets/images/partners/dec-2026/performance-science.jpeg" alt="" width="638" height="238" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item" aria-hidden="true"><span class="partner-logo" style="--mark-width:80.266%;--mark-x:9.867%;--mark-y:23.379%"><img src="assets/images/partners/dec-2026/oci-global.png" alt="" width="191" height="61" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item" aria-hidden="true"><span class="partner-logo" style="--mark-width:98.561%;--mark-x:0.72%;--mark-y:30.089%"><img src="assets/images/partners/dec-2026/ilex-ltd.png" alt="" width="293" height="55" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item" aria-hidden="true"><span class="partner-logo" style="--mark-width:113.86%;--mark-x:-7.991%;--mark-y:16.585%"><img src="assets/images/partners/dec-2026/echo-resources.png" alt="" width="322" height="90" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item" aria-hidden="true"><span class="partner-logo" style="--mark-width:73.338%;--mark-x:18.184%;--mark-y:-1.967%"><img src="assets/images/partners/dec-2026/focus-minerals.png" alt="" width="340" height="228" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item" aria-hidden="true"><span class="partner-logo" style="--mark-width:70.386%;--mark-x:14.69%;--mark-y:6.144%"><img src="assets/images/partners/dec-2026/silver-mountain-mining.png" alt="" width="300" height="180" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item" aria-hidden="true"><span class="partner-logo" style="--mark-width:68.487%;--mark-x:15.756%;--mark-y:16.117%"><img src="assets/images/partners/dec-2026/eagle-mountain-mining.png" alt="" width="212" height="98" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item" aria-hidden="true"><span class="partner-logo" style="--mark-width:66.602%;--mark-x:18.253%;--mark-y:2.738%"><img src="assets/images/partners/dec-2026/fmg.jpeg" alt="" width="300" height="200" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item" aria-hidden="true"><span class="partner-logo" style="--mark-width:69.368%;--mark-x:15.199%;--mark-y:19.093%"><img src="assets/images/partners/dec-2026/uon.jpeg" alt="" width="296" height="127" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item" aria-hidden="true"><span class="partner-logo" style="--mark-width:106.434%;--mark-x:-3.394%;--mark-y:-38.128%"><img src="assets/images/partners/dec-2026/regis-resources.jpeg" alt="" width="301" height="241" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item" aria-hidden="true"><span class="partner-logo" style="--mark-width:91.83%;--mark-x:2.545%;--mark-y:25.924%"><img src="assets/images/partners/dec-2026/trakka-mining-services.png" alt="" width="507" height="128" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item" aria-hidden="true"><span class="partner-logo" style="--mark-width:90.262%;--mark-x:5.093%;--mark-y:26.799%"><img src="assets/images/partners/dec-2026/wonbon.jpeg" alt="" width="202" height="49" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item" aria-hidden="true"><span class="partner-logo" style="--mark-width:79.848%;--mark-x:9.97%;--mark-y:19.486%"><img src="assets/images/partners/dec-2026/ibn.png" alt="" width="375" height="138" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item" aria-hidden="true"><span class="partner-logo" style="--mark-width:48.81%;--mark-x:25.595%;--mark-y:10.577%"><img src="assets/images/partners/dec-2026/ecu-australia.png" alt="" width="252" height="196" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item" aria-hidden="true"><span class="partner-logo" style="--mark-width:40.394%;--mark-x:30.644%;--mark-y:5.528%"><img src="assets/images/partners/dec-2026/dogs-refuge-home.png" alt="" width="216" height="228" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item" aria-hidden="true"><span class="partner-logo" style="--mark-width:37.963%;--mark-x:31.019%;--mark-y:10.577%"><img src="assets/images/partners/dec-2026/bon.jpeg" alt="" width="158" height="158" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item" aria-hidden="true"><span class="partner-logo" style="--mark-width:85.746%;--mark-x:9.271%;--mark-y:19.428%"><img src="assets/images/partners/dec-2026/pregnancy-to-parenthood.png" alt="" width="300" height="109" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item" aria-hidden="true"><span class="partner-logo" style="--mark-width:99.642%;--mark-x:0.737%;--mark-y:10.232%"><img src="assets/images/partners/dec-2026/panoramic-resources.jpeg" alt="" width="268" height="105" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item" aria-hidden="true"><span class="partner-logo" style="--mark-width:79.049%;--mark-x:10.476%;--mark-y:18.224%"><img src="assets/images/partners/dec-2026/australian-niugini-services.jpeg" alt="" width="186" height="72" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item" aria-hidden="true"><span class="partner-logo" style="--mark-width:98.541%;--mark-x:-0.228%;--mark-y:25.025%"><img src="assets/images/partners/dec-2026/reach-lx.png" alt="" width="463" height="110" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item" aria-hidden="true"><span class="partner-logo" style="--mark-width:90.169%;--mark-x:4.738%;--mark-y:27.419%"><img src="assets/images/partners/dec-2026/kpac.png" alt="" width="763" height="178" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item" aria-hidden="true"><span class="partner-logo" style="--mark-width:132.699%;--mark-x:-15.541%;--mark-y:9.247%"><img src="assets/images/partners/dec-2026/encounter.png" alt="" width="328" height="103" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item" aria-hidden="true"><span class="partner-logo" style="--mark-width:103.97%;--mark-x:-2.229%;--mark-y:23.895%"><img src="assets/images/partners/dec-2026/srk-consulting.png" alt="" width="426" height="93" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item" aria-hidden="true"><span class="partner-logo" style="--mark-width:89.815%;--mark-x:5.093%;--mark-y:26.683%"><img src="assets/images/partners/dec-2026/wa-demirs.png" alt="" width="220" height="55" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item" aria-hidden="true"><span class="partner-logo" style="--mark-width:52.642%;--mark-x:23.679%;--mark-y:10.577%"><img src="assets/images/partners/dec-2026/hope-community-services.png" alt="" width="312" height="225" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item" aria-hidden="true"><span class="partner-logo" style="--mark-width:69.561%;--mark-x:15.517%;--mark-y:-50.225%"><img src="assets/images/partners/dec-2026/wedgetail.png" alt="" width="351" height="528" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item" aria-hidden="true"><span class="partner-logo" style="--mark-width:89.815%;--mark-x:5.093%;--mark-y:26.61%"><img src="assets/images/partners/dec-2026/metisphere.png" alt="" width="319" height="80" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item marquee-item-text" aria-hidden="true"><span class="partner-wordmark"><strong>Gundaring</strong><span>Aboriginal Corporation</span><small>ORIC Reg 9340</small></span></div>
+                    <div class="marquee-item" aria-hidden="true"><span class="partner-logo" style="--mark-width:74.022%;--mark-x:13.449%;--mark-y:20.398%"><img src="assets/images/partners/dec-2026/juniper.png" alt="" width="161" height="62" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item" aria-hidden="true"><span class="partner-logo" style="--mark-width:90.62%;--mark-x:5.093%;--mark-y:35.152%"><img src="assets/images/partners/dec-2026/nittetsu-mining.png" alt="" width="450" height="71" loading="lazy" decoding="async"></span></div>
+                    <div class="marquee-item" aria-hidden="true"><span class="partner-logo" style="--mark-width:89.815%;--mark-x:5.093%;--mark-y:0.956%"><img src="assets/images/partners/dec-2026/wa-dwer.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"></span></div>
+                </div>
+            </div>
+
+            <!-- Boomerang Curved Section Divider with Whispy Wind Strands to Dedication -->
+            <div class="boomerang-divider-wrapper strands-teal boomerang-divider-bottom" aria-hidden="true">
+                <svg class="boomerang-svg" viewBox="0 0 1440 120" preserveAspectRatio="none">
+                    <path class="boomerang-wind-strand-1" d="M0,0 C120,22 310,48 580,78 C860,110 1150,118 1440,10" />
+                    <path class="boomerang-wind-strand-2" d="M0,12 C160,35 380,58 620,88 C940,122 1200,95 1440,0" />
+                    <path class="boomerang-wind-strand-3" d="M0,24 C140,42 360,65 600,92 C910,120 1180,90 1440,8" />
+                    <path class="boomerang-accent-path-glow" d="M0,0 C100,12 280,32 550,70 C880,118 1120,105 1440,0" />
+                    <path class="boomerang-accent-path" d="M0,0 C100,12 280,32 550,70 C880,118 1120,105 1440,0" />
+                    <path class="fill-accent" d="M0,0 C100,12 280,32 550,70 C880,118 1120,105 1440,0 L1440,120 L0,120 Z" />
+                </svg>
+            </div>
+        </section>
+
+        <!-- Our Focus -->
+        <section class="dedication section-accent" id="dedication">
+            <div class="container">
+                <div class="grid-2col">
+                    <div class="dedication-content fade-in-up">
+                        <h2>Our Focus</h2>
+                        <p class="section-lead">When an organisation grows or changes direction, the way people work together has to change with it.</p>
+                        <p>We help you decide what needs to change in practice. That might mean redesigning roles, helping managers lead a newly formed team, or giving a leadership group time to agree what it will ask of people and why.</p>
+                        <p>Our work brings together strategic HR, organisational development, leadership and team development, and coaching. You can start with the issue you&rsquo;re facing today.</p>
+                        <div style="margin-top: 2rem;">
+                            <a href="about/index.html" class="btn btn-outline">
+                                <span>Why Work With Us</span>
+                                <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="photo-deck fade-in-up" aria-label="Harambee photo collection">
+                        <div class="photo-deck-stage">
+                            <figure class="photo-deck-card" data-depth="0">
+                                <img src="Old Website Docs and Photos/Team-Photo-1.png" alt="The Harambee collective standing together outdoors" loading="lazy" decoding="async">
+                                <figcaption>The people behind Harambee</figcaption>
+                            </figure>
+                            <figure class="photo-deck-card" data-depth="1" aria-hidden="true">
+                                <img src="Old Website Docs and Photos/IMG_3808.jpeg" alt="Workshop participants sharing ideas around a team canvas" loading="lazy" decoding="async">
+                                <figcaption>Putting ideas on the team canvas</figcaption>
+                            </figure>
+                            <figure class="photo-deck-card" data-depth="2" aria-hidden="true">
+                                <img src="Old Website Docs and Photos/IMG_3812.jpeg" alt="Two participants discussing their team canvas" loading="lazy" decoding="async">
+                                <figcaption>Talking through the team&rsquo;s priorities</figcaption>
+                            </figure>
+                            <button type="button" class="photo-deck-next" aria-label="Next photo" hidden><span>Next photo <i class="fas fa-arrow-right" aria-hidden="true"></i></span></button>
+                        </div>
+                        <p class="photo-deck-status" aria-live="polite" aria-atomic="true">Photo 1 of 3</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Boomerang Curved Section Divider with Whispy Wind Strands to Solutions -->
+            <div class="boomerang-divider-wrapper strands-ivory boomerang-divider-bottom" aria-hidden="true">
+                <svg class="boomerang-svg" viewBox="0 0 1440 120" preserveAspectRatio="none">
+                    <path class="boomerang-wind-strand-1" d="M0,8 C280,95 590,130 920,55 C1180,20 1360,6 1440,0" />
+                    <path class="boomerang-wind-strand-2" d="M0,18 C350,118 630,105 860,78 C1120,45 1310,25 1440,10" />
+                    <path class="boomerang-wind-strand-3" d="M0,0 C220,70 510,112 840,88 C1200,48 1380,18 1440,4" />
+                    <path class="boomerang-accent-path-glow" d="M0,0 C320,105 560,118 890,70 C1160,32 1340,12 1440,0" />
+                    <path class="boomerang-accent-path" d="M0,0 C320,105 560,118 890,70 C1160,32 1340,12 1440,0" />
+                    <path class="fill-primary-dark" d="M0,0 C320,105 560,118 890,70 C1160,32 1340,12 1440,0 L1440,120 L0,120 Z" />
+                </svg>
+            </div>
+        </section>
+
+        <!-- Solutions Section -->
+        <section class="services section-primary" id="services">
+            <div class="container">
+                <div class="text-center fade-in-up" style="max-width: 900px; margin: 0 auto 3.5rem;">
+                    <h2>Our Solutions</h2>
+                    <p>Four areas of work, each shaped around what your organisation needs and how your people work.</p>
+                </div>
+
+                <div class="services-grid">
+                    <article class="service-card fade-in-up">
+                        <div class="service-img-wrapper">
+                            <img src="Old Website Docs and Photos/hands.jpg" alt="Hands working together" loading="lazy" decoding="async">
+                        </div>
+                        <div class="service-content">
+                            <h3>Strategic HR</h3>
+                            <p>Make your people strategy part of your business strategy, from workforce planning and role clarity to fair, workable policies.</p>
+                            <a href="services/strategic-human-resources.html" class="btn btn-outline btn-full">
+                                <span>Explore</span><span class="sr-only"> Strategic HR</span>
+                                <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </article>
+                    <article class="service-card fade-in-up">
+                        <div class="service-img-wrapper">
+                            <img src="Old Website Docs and Photos/DSC1428.jpg" alt="Harambee team members outdoors" loading="lazy" decoding="async">
+                        </div>
+                        <div class="service-content">
+                            <h3>Organisational Development</h3>
+                            <p>When decisions stall or teams work at cross-purposes, look at how the organisation is set up. We help clarify who decides what, how teams work together, and what needs to change.</p>
+                            <a href="services/organisational-development.html" class="btn btn-outline btn-full">
+                                <span>Explore</span><span class="sr-only"> Organisational Development</span>
+                                <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </article>
+                    <article class="service-card fade-in-up">
+                        <div class="service-img-wrapper">
+                            <img src="Old Website Docs and Photos/IMG_3868.jpeg" alt="Participants at a Harambee session" loading="lazy" decoding="async">
+                        </div>
+                        <div class="service-content">
+                            <h3>Leadership &amp; Team Development and Facilitation</h3>
+                            <p>Build the skills leaders need for the work in front of them, from giving useful feedback to guiding a team through change.</p>
+                            <a href="services/leadership-development-coaching.html" class="btn btn-outline btn-full">
+                                <span>Explore</span><span class="sr-only"> Leadership &amp; Team Development and Facilitation</span>
+                                <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </article>
+                    <article class="service-card fade-in-up">
+                        <div class="service-img-wrapper">
+                            <img src="Old Website Docs and Photos/IMG_3812.jpeg" alt="Two participants discussing a team canvas" loading="lazy" decoding="async">
+                        </div>
+                        <div class="service-content">
+                            <h3>Coaching</h3>
+                            <p>Make room to think through an important decision, a new role, or a difficult conversation. We coach leaders one to one and work with teams on how they lead together.</p>
+                            <a href="services/leadership-development-coaching.html#coaching" class="btn btn-outline btn-full">
+                                <span>Explore</span><span class="sr-only"> Coaching</span>
+                                <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+            <!-- Boomerang Curved Section Divider with Whispy Wind Strands to Songline River Journey -->
+            <div class="boomerang-divider-wrapper boomerang-divider-bottom" aria-hidden="true">
+                <svg class="boomerang-svg" viewBox="0 0 1440 120" preserveAspectRatio="none">
+                    <path class="boomerang-wind-strand-1" d="M0,0 C120,22 310,48 580,78 C860,110 1150,118 1440,10" />
+                    <path class="boomerang-wind-strand-2" d="M0,12 C160,35 380,58 620,88 C940,122 1200,95 1440,0" />
+                    <path class="boomerang-wind-strand-3" d="M0,24 C140,42 360,65 600,92 C910,120 1180,90 1440,8" />
+                    <path class="boomerang-accent-path-glow" d="M0,0 C100,12 280,32 550,70 C880,118 1120,105 1440,0" />
+                    <path class="boomerang-accent-path" d="M0,0 C100,12 280,32 550,70 C880,118 1120,105 1440,0" />
+                    <path class="fill-darker" d="M0,0 C100,12 280,32 550,70 C880,118 1120,105 1440,0 L1440,120 L0,120 Z" />
+                </svg>
+            </div>
+        </section>
+
+        <!-- A hand-drawn route through how Harambee works -->
+        <section class="journey-section section-dark" id="why-choose">
+            <div class="container">
+                <div class="journey-header fade-in-up">
+                    <h2>Why Harambee</h2>
+                    <p>Bringing HR, organisational design and leadership into the same conversation changes what you can solve. Here&rsquo;s how that shapes our work.</p>
+                </div>
+
+                <div class="hand-drawn-journey">
+                    <article class="journey-stop">
+                        <div class="journey-copy">
+                            <h3>People-first, system-smart</h3>
+                            <p>A team can have capable people and still get stuck. We look at the work they&rsquo;re being asked to do and the structures around it, from who has the authority to make decisions to how teams are expected to work together.</p>
+                        </div>
+                        <div class="journey-route" aria-hidden="true">
+                            <svg class="journey-ink" viewBox="0 0 80 240" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+                            <path class="journey-pencil" d="M40 0 C43 20 60 30 60 58 C60 89 38 101 40 126 C44 165 69 175 59 200 C54 218 42 225 40 240"/>
+                            <path class="journey-dashes" d="M40 0 C43 20 60 30 60 58 C60 89 38 101 40 126 C44 165 69 175 59 200 C54 218 42 225 40 240"/>
+                        </svg>
+                            <svg class="journey-waypoint" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+                            <path d="M7 8 Q13 13 24 25 M24 7 Q15 14 8 24 M6 9 L10 12 M23 23 L26 26"/>
+                        </svg>
+                        </div>
+                        <figure class="journey-photo">
+                            <img src="Old Website Docs and Photos/IMG_3808.jpeg" alt="A workshop participant adding notes to a team canvas" loading="lazy" decoding="async">
+                        </figure>
+                    </article>
+                    <article class="journey-stop journey-stop-reverse">
+                        <div class="journey-copy">
+                            <h3>Humanity-led leadership</h3>
+                            <p>We help leaders handle the conversations that shape working life: giving honest feedback, disagreeing constructively, and helping a team find its feet when plans change.</p>
+                        </div>
+                        <div class="journey-route" aria-hidden="true">
+                            <svg class="journey-ink" viewBox="0 0 80 240" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+                            <path class="journey-pencil" d="M40 0 C38 22 19 32 20 64 C19 92 41 109 40 126 C39 153 12 174 17 196 C20 217 38 225 40 240"/>
+                            <path class="journey-dashes" d="M40 0 C38 22 19 32 20 64 C19 92 41 109 40 126 C39 153 12 174 17 196 C20 217 38 225 40 240"/>
+                        </svg>
+                            <svg class="journey-waypoint" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+                            <path d="M7 8 Q13 13 24 25 M24 7 Q15 14 8 24 M6 9 L10 12 M23 23 L26 26"/>
+                        </svg>
+                        </div>
+                        <figure class="journey-photo">
+                            <img src="Old Website Docs and Photos/IMG_3813.jpeg" alt="Two workshop participants discussing ideas on their shared canvas" loading="lazy" decoding="async">
+                        </figure>
+                    </article>
+                    <article class="journey-stop">
+                        <div class="journey-copy">
+                            <h3>Tailored, not templated</h3>
+                            <p>We start with what is happening in your organisation. The right response might be clearer roles, time for a leadership team to agree how it will work, or support for one person stepping into a bigger job.</p>
+                        </div>
+                        <div class="journey-route" aria-hidden="true">
+                            <svg class="journey-ink" viewBox="0 0 80 240" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+                            <path class="journey-pencil" d="M40 0 C41 27 60 39 57 61 C53 92 37 101 40 126 C42 154 66 173 62 192 C59 214 46 225 40 240"/>
+                            <path class="journey-dashes" d="M40 0 C41 27 60 39 57 61 C53 92 37 101 40 126 C42 154 66 173 62 192 C59 214 46 225 40 240"/>
+                        </svg>
+                            <svg class="journey-waypoint" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+                            <path d="M7 8 Q13 13 24 25 M24 7 Q15 14 8 24 M6 9 L10 12 M23 23 L26 26"/>
+                        </svg>
+                        </div>
+                        <figure class="journey-photo">
+                            <img src="Old Website Docs and Photos/IMG_3871.jpeg" alt="A group talking together outdoors" loading="lazy" decoding="async">
+                        </figure>
+                    </article>
+                    <article class="journey-stop journey-stop-reverse">
+                        <div class="journey-copy">
+                            <h3>Clear, usable, real</h3>
+                            <p>People should be able to use what they learn as soon as they&rsquo;re back at work. We leave teams with questions they can ask, tools they can pick up again, and a clear sense of what they&rsquo;ve agreed to do next.</p>
+                        </div>
+                        <div class="journey-route" aria-hidden="true">
+                            <svg class="journey-ink" viewBox="0 0 80 240" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+                            <path class="journey-pencil" d="M40 0 C40 22 16 40 21 70 C25 94 40 104 40 126 C39 151 21 174 26 194 C30 213 39 225 40 240"/>
+                            <path class="journey-dashes" d="M40 0 C40 22 16 40 21 70 C25 94 40 104 40 126 C39 151 21 174 26 194 C30 213 39 225 40 240"/>
+                        </svg>
+                            <svg class="journey-waypoint" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+                            <path d="M7 8 Q13 13 24 25 M24 7 Q15 14 8 24 M6 9 L10 12 M23 23 L26 26"/>
+                        </svg>
+                        </div>
+                        <figure class="journey-photo">
+                            <img src="Old Website Docs and Photos/IMG_3812.jpeg" alt="Workshop participants reflecting on their team canvas" loading="lazy" decoding="async">
+                        </figure>
+                    </article>
+                </div>
+                <div class="journey-audience">
+                    <div>
+                        <h2>Who We Work With</h2>
+                        <p>We work with boards, executive teams and HR leaders, often when their organisation is growing, restructuring or preparing for a leadership transition.</p>
+                    </div>
+                    <a href="about/index.html" class="btn btn-outline">What sets us apart</a>
+                </div>
+            </div>
+
+            <!-- Boomerang Curved Section Divider with Whispy Wind Strands to About -->
+            <div class="boomerang-divider-wrapper boomerang-divider-bottom" aria-hidden="true">
+                <svg class="boomerang-svg" viewBox="0 0 1440 120" preserveAspectRatio="none">
+                    <path class="boomerang-wind-strand-1" d="M0,8 C280,95 590,130 920,55 C1180,20 1360,6 1440,0" />
+                    <path class="boomerang-wind-strand-2" d="M0,18 C350,118 630,105 860,78 C1120,45 1310,25 1440,10" />
+                    <path class="boomerang-wind-strand-3" d="M0,0 C220,70 510,112 840,88 C1200,48 1380,18 1440,4" />
+                    <path class="boomerang-accent-path-glow" d="M0,0 C320,105 560,118 890,70 C1160,32 1340,12 1440,0" />
+                    <path class="boomerang-accent-path" d="M0,0 C320,105 560,118 890,70 C1160,32 1340,12 1440,0" />
+                    <path class="fill-off-white" d="M0,0 C320,105 560,118 890,70 C1160,32 1340,12 1440,0 L1440,120 L0,120 Z" />
+                </svg>
+            </div>
+        </section>
+
+        <!-- Social impact -->
+        <section class="about-us section-off-white" id="about">
+            <div class="container">
+                <div class="text-center section-intro fade-in-up">
+                    <h2>Social Impact</h2>
+                    <p class="section-lead">Making a difference together.</p>
+                </div>
+
+                <div class="power-of-we-ecosystem impact-switcher fade-in-up">
+                    <div class="ecosystem-nav-panel">
+                        <button type="button" class="ecosystem-node-tab active" data-ecosystem="global" aria-pressed="true" aria-controls="ecosystemDisplayCanvas">
+                            <span class="ecosystem-tab-body">Business for Good</span>
+                        </button>
+                        <button type="button" class="ecosystem-node-tab" data-ecosystem="firstnations" aria-pressed="false" aria-controls="ecosystemDisplayCanvas">
+                            <span class="ecosystem-tab-body">Supporting First Nations Enterprises</span>
+                        </button>
+                    </div>
+                    <div class="ecosystem-display-canvas" id="ecosystemDisplayCanvas" aria-live="polite">
+                        <div class="ecosystem-display-media">
+                            <img src="Old Website Docs and Photos/IMG_3808.jpeg" alt="Participants working together in a team workshop" loading="lazy" decoding="async">
+                        </div>
+                        <div class="ecosystem-display-body">
+                            <h3>Business for Good</h3>
+                            <p>Through our partnership with B1G1 Business for Good, each Harambee engagement contributes to initiatives aligned with the United Nations Sustainable Development Goals.</p>
+                        </div>
+                    </div>
+                </div>
+                <p class="impact-link fade-in-up"><a href="services/first-nations-entrepreneurs.html">Explore our work with First Nations enterprises <span aria-hidden="true">&rarr;</span></a></p>
+            </div>
+
+            <!-- Boomerang Curved Section Divider with Whispy Wind Strands to Collective Tapestry -->
+            <div class="boomerang-divider-wrapper strands-teal boomerang-divider-bottom" aria-hidden="true">
+                <svg class="boomerang-svg" viewBox="0 0 1440 120" preserveAspectRatio="none">
+                    <path class="boomerang-wind-strand-1" d="M0,0 C120,22 310,48 580,78 C860,110 1150,118 1440,10" />
+                    <path class="boomerang-wind-strand-2" d="M0,12 C160,35 380,58 620,88 C940,122 1200,95 1440,0" />
+                    <path class="boomerang-wind-strand-3" d="M0,24 C140,42 360,65 600,92 C910,120 1180,90 1440,8" />
+                    <path class="boomerang-accent-path-glow" d="M0,0 C100,12 280,32 550,70 C880,118 1120,105 1440,0" />
+                    <path class="boomerang-accent-path" d="M0,0 C100,12 280,32 550,70 C880,118 1120,105 1440,0" />
+                    <path class="fill-darker" d="M0,0 C100,12 280,32 550,70 C880,118 1120,105 1440,0 L1440,120 L0,120 Z" />
+                </svg>
+            </div>
+        </section>
+
+        <!-- Interactive "Collective Tapestry" (Team Showcase with Locked Dimensions) -->
+        <section class="team section-dark" id="team">
+            <div class="container">
+                <div class="text-center fade-in-up" style="max-width: 840px; margin: 0 auto;">
+                    <h2>Our People</h2>
+                    <p>Meet the consultants, coaches and facilitators who bring different backgrounds to the work.</p>
+                </div>
+
+                <div class="tapestry-wrapper fade-in-up">
+                    <!-- Interactive Avatar Selector Ribbon -->
+                    <div class="tapestry-ribbon">
+                        <button type="button" class="tapestry-avatar-btn active" data-member="monica" aria-label="Select Monica Kander">
+                            <img src="assets/images/team/dec-2026/monica-kander.jpg" alt="" class="tapestry-avatar-img" loading="lazy" decoding="async">
+                            <span class="tapestry-avatar-name">Monica</span>
+                        </button>
+                        <button type="button" class="tapestry-avatar-btn" data-member="melanie" aria-label="Select Melanie Freeman">
+                            <img src="assets/images/team/dec-2026/melanie-freeman.jpg" alt="" class="tapestry-avatar-img" loading="lazy" decoding="async">
+                            <span class="tapestry-avatar-name">Mel</span>
+                        </button>
+                        <button type="button" class="tapestry-avatar-btn" data-member="michaela" aria-label="Select Michaela Minogue">
+                            <img src="assets/images/team/michaela-minogue.webp" alt="" class="tapestry-avatar-img" loading="lazy" decoding="async">
+                            <span class="tapestry-avatar-name">Michaela</span>
+                        </button>
+                        <button type="button" class="tapestry-avatar-btn" data-member="justin" aria-label="Select Justin Williams">
+                            <img src="assets/images/team/dec-2026/justin-williams.jpeg" alt="" class="tapestry-avatar-img" loading="lazy" decoding="async">
+                            <span class="tapestry-avatar-name">Justin</span>
+                        </button>
+                        <button type="button" class="tapestry-avatar-btn" data-member="jo" aria-label="Select Dr Johanne Klap">
+                            <img src="assets/images/team/dec-2026/dr-johanne-klap.png" alt="" class="tapestry-avatar-img" loading="lazy" decoding="async">
+                            <span class="tapestry-avatar-name">Jo</span>
+                        </button>
+                        <button type="button" class="tapestry-avatar-btn" data-member="diren" aria-label="Select Diren Inderjeeth">
+                            <img src="assets/images/team/dec-2026/diren-inderjeeth.jpg" alt="" class="tapestry-avatar-img" loading="lazy" decoding="async">
+                            <span class="tapestry-avatar-name">Diren</span>
+                        </button>
+                        <button type="button" class="tapestry-avatar-btn" data-member="nancy" aria-label="Select Dr Nancy Pavisich">
+                            <img src="assets/images/team/dec-2026/dr-nancy-pavisich.png" alt="" class="tapestry-avatar-img" loading="lazy" decoding="async">
+                            <span class="tapestry-avatar-name">Nancy</span>
+                        </button>
+                        <button type="button" class="tapestry-avatar-btn" data-member="vish" aria-label="Select Dr Vish Ramakonar">
+                            <img src="assets/images/team/dec-2026/dr-vish-ramakonar.jpeg" alt="" class="tapestry-avatar-img" loading="lazy" decoding="async">
+                            <span class="tapestry-avatar-name">Vish</span>
+                        </button>
+                    </div>
+
+                    <!-- Master Stage Display Card with Locked Dimensions -->
+                    <div class="tapestry-stage-card" id="tapestryStageCard">
+                        <div class="tapestry-stage-portrait-wrapper">
+                            <img src="assets/images/team/dec-2026/monica-kander.jpg" alt="Monica Kander" class="tapestry-stage-portrait" loading="lazy" decoding="async">
+                        </div>
+                        <div class="tapestry-stage-details">
+                            <h3>Monica Kander</h3>
+                            <span class="tapestry-stage-role">Founder &amp; Director, Organisational Development Consultant &amp; Leadership Coach</span>
+                            <p class="tapestry-stage-narrative">Monica brings more than 20 years of global experience in HR, organisational development and consulting. She helps leaders tackle complex organisational challenges and build workplaces grounded in trust, inclusion and psychological safety.</p>
+                            <div class="tapestry-stage-actions">
+                                <button type="button" onclick="openBio('monica')" class="btn btn-primary tapestry-bio-btn">
+                                    <span>Read Full Biography</span>
+                                    <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                                </button>
+                                <a href="https://outlook.office.com/book/MonicaKanderBookaCoachingSession@monicakander.com/" target="_blank" rel="noreferrer" class="btn btn-outline tapestry-consult-link">
+                                    <span>Book a Consultation</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="text-center fade-in-up" style="margin-top: 3.5rem;">
+                    <a href="team/index.html" class="btn btn-outline">
+                        <span>Explore Full Directory of Associate Consultants</span>
+                        <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Boomerang Curved Section Divider with Whispy Wind Strands to Booking CTA -->
+            <div class="boomerang-divider-wrapper boomerang-divider-bottom" aria-hidden="true">
+                <svg class="boomerang-svg" viewBox="0 0 1440 120" preserveAspectRatio="none">
+                    <path class="boomerang-wind-strand-1" d="M0,8 C280,95 590,130 920,55 C1180,20 1360,6 1440,0" />
+                    <path class="boomerang-wind-strand-2" d="M0,18 C350,118 630,105 860,78 C1120,45 1310,25 1440,10" />
+                    <path class="boomerang-wind-strand-3" d="M0,0 C220,70 510,112 840,88 C1200,48 1380,18 1440,4" />
+                    <path class="boomerang-accent-path-glow" d="M0,0 C320,105 560,118 890,70 C1160,32 1340,12 1440,0" />
+                    <path class="boomerang-accent-path" d="M0,0 C320,105 560,118 890,70 C1160,32 1340,12 1440,0" />
+                    <path class="fill-accent" d="M0,0 C320,105 560,118 890,70 C1160,32 1340,12 1440,0 L1440,120 L0,120 Z" />
+                </svg>
+            </div>
+        </section>
+
+        <!-- Consultation Booking CTA -->
+        <section class="booking-soon section-accent text-center" id="booking">
+            <div class="container fade-in-up">
+                <h2 style="color: var(--color-primary-dark); margin-bottom: 1.25rem;">Let&rsquo;s Build Capability That Lasts</h2>
+                <p class="booking-intro">Tell us what you&rsquo;re working through. We&rsquo;ll use the first call to understand where you want to go, what&rsquo;s getting in the way, and where we could help.</p>
+                <a href="https://outlook.office.com/book/MonicaKanderBookaCoachingSession@monicakander.com/" target="_blank" rel="noreferrer" class="btn btn-outline">
+                    <span>Book a 45-minute consultation</span>
+                    <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                </a>
+            </div>
+
+            <!-- Boomerang Curved Section Divider with Whispy Wind Strands to Contact -->
+            <div class="boomerang-divider-wrapper strands-ivory boomerang-divider-bottom" aria-hidden="true">
+                <svg class="boomerang-svg" viewBox="0 0 1440 120" preserveAspectRatio="none">
+                    <path class="boomerang-wind-strand-1" d="M0,0 C120,22 310,48 580,78 C860,110 1150,118 1440,10" />
+                    <path class="boomerang-wind-strand-2" d="M0,12 C160,35 380,58 620,88 C940,122 1200,95 1440,0" />
+                    <path class="boomerang-wind-strand-3" d="M0,24 C140,42 360,65 600,92 C910,120 1180,90 1440,8" />
+                    <path class="boomerang-accent-path-glow" d="M0,0 C100,12 280,32 550,70 C880,118 1120,105 1440,0" />
+                    <path class="boomerang-accent-path" d="M0,0 C100,12 280,32 550,70 C880,118 1120,105 1440,0" />
+                    <path class="fill-primary-dark" d="M0,0 C100,12 280,32 550,70 C880,118 1120,105 1440,0 L1440,120 L0,120 Z" />
+                </svg>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact section-primary" id="contact">
+            <div class="container">
+                <div class="text-center fade-in-up" style="max-width: 800px; margin: 0 auto 3.5rem;">
+                    <h2>Connect With Us</h2>
+                    <p>Tell us what you&rsquo;re working on, or get in touch to ask a question.</p>
+                </div>
+
+                <div class="grid-2col">
+                    <div class="contact-details fade-in-up">
+                        <h3 style="color: var(--color-accent); margin-bottom: 1.5rem;">Contact details</h3>
+
+                        <ul class="direct-contact-list">
+                            <li><i class="fas fa-envelope" aria-hidden="true"></i> <a href="mailto:info@harambeeco.com">info@harambeeco.com</a></li>
+                            <li><i class="fab fa-whatsapp" aria-hidden="true"></i> <a href="https://wa.me/61417263795" target="_blank" rel="noreferrer">+61 417 263 795</a></li>
+                            <li><i class="fab fa-instagram" aria-hidden="true"></i> <a href="https://www.instagram.com/harambee_consulting_collective/" target="_blank" rel="noreferrer">@harambee_consulting_collective</a></li>
+                            <li><i class="fab fa-linkedin-in" aria-hidden="true"></i> <a href="https://www.linkedin.com/company/monicakander/?viewAsMember=true" target="_blank" rel="noreferrer">Harambee Consulting Collective</a></li>
+                        </ul>
+
+                        <div style="margin-top: 2rem;">
+                            <a href="https://outlook.office.com/book/MonicaKanderBookaCoachingSession@monicakander.com/" target="_blank" rel="noreferrer" class="btn btn-outline">
+                                <span>Book a 45-Minute Consultation</span>
+                                <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-wrapper fade-in-up">
+                        <h3 style="color: var(--color-primary-dark); margin-bottom: 0.5rem;">Send an Enquiry</h3>
+                        <p>Add a few details. We&rsquo;ll open an email draft for you to review and send.</p>
+                        <form data-mailto-target="info@harambeeco.com" data-mailto-subject="Harambee website enquiry">
+                            <div class="form-group">
+                                <label for="contact-name">Name</label>
+                                <input type="text" id="contact-name" name="name" class="form-control" placeholder="Your Name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="contact-email">Email</label>
+                                <input type="email" id="contact-email" name="email" class="form-control" placeholder="Your Email Address" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="contact-organisation">Organisation</label>
+                                <input type="text" id="contact-organisation" name="organisation" class="form-control" placeholder="Your Organisation / Company">
+                            </div>
+                            <div class="form-group">
+                                <label for="contact-message">How can we help?</label>
+                                <textarea id="contact-message" name="message" class="form-control" rows="5" placeholder="Tell us about your team, leadership, or organisational needs" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-full">
+                                <span>Open Email Draft</span>
+                                <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Google Map Section -->
+        <section class="map-section" aria-label="Harambee Headquarters Location">
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d216481.46645727566!2d115.72614079453125!3d-31.953063!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2a32966cdb47733d%3A0x304f0b535df55d0!2sPerth%20WA!5e0!3m2!1sen!2sau!4v1711076000000!5m2!1sen!2sau"
+                width="100%"
+                height="380"
+                style="border: 0; display: block;"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Harambee Consulting Collective Location - Perth, Western Australia">
+            </iframe>
+        </section>
+    </main>
+
+    <!-- Footer with Hover-Driven Cultural Acknowledgement -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img src="Old Website Docs and Photos/Harambee_Logo_white.png" alt="Harambee Consulting Collective" class="footer-logo">
+                    <p class="footer-intro">Harambee is a Perth-based management consultancy with a global reach. We partner with organisations to build adaptive cultures, strengthen leadership, and design human-centred workplaces where people and performance grow together.</p>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services/index.html">Our Solutions</a></li>
+                        <li><a href="about/index.html">About Us</a></li>
+                        <li><a href="team/index.html">Our Team</a></li>
+                        <li><a href="contact/index.html">Connect With Us</a></li>
+                        <li><a href="subscribe/index.html">Subscribe</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-ack">
+                    <div class="ack-box" aria-label="Acknowledgement of Country">
+                        <div class="ack-title">
+                            <i class="fas fa-feather-alt" aria-hidden="true"></i>
+                            <span>Acknowledgement of Country</span>
+                        </div>
+                        <p class="ack-excerpt">Harambee acknowledges the Traditional Custodians of the lands on which we live, work, and gather, the Whadjuk People of the Noongar Nation, and we pay our respects to Elders past and present.</p>
+                        <div id="footerAckFullHome" class="ack-expandable-content">
+                            <p>We honour the enduring wisdom, strength, and stewardship of First Nations peoples, whose deep connection to Country has shaped lands, waters, and communities for countless generations. Their knowledge, stories, and cultures continue to enrich and guide us.</p>
+                            <p>In the spirit of Harambee - all pulling together - we are committed to listening with curiosity, leading with care, acting with courage, and creating opportunities that empower people and communities to thrive. We walk respectfully alongside First Nations peoples toward a future grounded in connection, reconciliation, and self-determination.</p>
+                        </div>
+                        <button type="button" class="ack-toggle-btn" aria-label="Toggle full Acknowledgement of Country">
+                            <span class="ack-btn-text">Read Full Cultural Acknowledgement</span>
+                            <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Harambee Consulting Collective Pty Ltd. All Rights Reserved.</p>
+                <div class="footer-socials">
+                    <a href="https://www.linkedin.com/company/monicakander/?viewAsMember=true" target="_blank" rel="noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
+                    <a href="https://www.instagram.com/harambee_consulting_collective/" target="_blank" rel="noreferrer" style="margin-left: 1rem;" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bio Modal Structure -->
+    <div id="bioModal" class="modal-overlay" role="dialog" aria-modal="true" aria-label="Team Member Biography">
+        <div class="modal-content">
+            <button class="close-modal" aria-label="Close modal">&times;</button>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <!-- Script Engine -->
+    <script src="script.js"></script>
+    <script src="assets/js/experience.js"></script>
+</body>
+</html>

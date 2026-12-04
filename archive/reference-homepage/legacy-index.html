@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harambee Consulting Collective | Transforming Workplaces</title>
+    <meta name="description" content="Harambee Consulting Collective transforms HR from a compliance function into a powerful catalyst for human-centred growth, innovation, and impact.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700&family=Mulish:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- GSAP for Smooth Animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    
+    <!-- Lenis for Smooth Scrolling -->
+    <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.19/bundled/lenis.min.js"></script>
+</head>
+<body>
+
+    <!-- ================================================================
+         HEADER - transparent bg, turns green on scroll, sticky
+         ================================================================ -->
+    <header class="header" id="header">
+        <div class="header-container">
+            <a href="#" class="logo">
+                <img src="Logo Header.png" alt="Harambee Consulting Collective Logo" class="logo-img">
+            </a>
+            <div class="header-actions">
+                <a href="https://linkedin.com" target="_blank" class="social-icon" aria-label="LinkedIn">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+                <a href="#contact" class="btn btn-primary">Contact Us</a>
+                <button class="mobile-menu-toggle" aria-label="Toggle Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- ================================================================
+             1. HERO - "Welcome to Harambee Consulting Collective"
+             ================================================================ -->
+        <section class="hero" id="home">
+            <div class="hero-bg" style="background-image: url('Harambee Consulting Collective_files/photo-1541976844346-f18aeac57b06.jpeg');"></div>
+            <div class="hero-overlay"></div>
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <h1 class="hero-title animate-up">Welcome to Harambee Consulting Collective</h1>
+                    <p class="hero-text animate-up split-delay">The name Harambee, meaning "all pull together" in Swahili, reflects our commitment to unity, collaboration, and inclusivity. It connects us to our heritage, reminding us of our purpose as an organisation — transforming lives through collective effort.</p>
+                    <div class="hero-actions animate-up split-delay-2">
+                        <a href="#services" class="btn btn-primary">Get Started</a>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <div class="mouse">
+                    <div class="wheel"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================================================
+             2. TRUSTED BY LEADING COMPANIES - scrolling banner + welcome to country
+             ================================================================ -->
+        <section class="trusted" id="trusted">
+            <div class="trusted-header text-center">
+                <h2>Trusted by Leading Companies</h2>
+                <p>Building trusted leaders and trusting teams starts with a trusted partnership.</p>
+            </div>
+            <div class="marquee-container">
+                <div class="marquee-content">
+                    <img src="Monica Kander Website/AHRI.png" alt="AHRI">
+                    <img src="Monica Kander Website/HG.png" alt="HG">
+                    <img src="Monica Kander Website/TLCG.png" alt="TLCG">
+                    <img src="Monica Kander Website/Wonbon.png" alt="Wonbon">
+                    <!-- Duplicated for seamless loop -->
+                    <img src="Monica Kander Website/AHRI.png" alt="AHRI">
+                    <img src="Monica Kander Website/HG.png" alt="HG">
+                    <img src="Monica Kander Website/TLCG.png" alt="TLCG">
+                    <img src="Monica Kander Website/Wonbon.png" alt="Wonbon">
+                    <img src="Monica Kander Website/AHRI.png" alt="AHRI">
+                    <img src="Monica Kander Website/HG.png" alt="HG">
+                    <img src="Monica Kander Website/TLCG.png" alt="TLCG">
+                    <img src="Monica Kander Website/Wonbon.png" alt="Wonbon">
+                </div>
+            </div>
+            <div class="container text-center py-small">
+                <p class="acknowledgement"><em>We live and work on the unceded lands of First Nations people. I respectfully acknowledge the traditional owners of the land on which I live, the Whadjuk people of the Noongar Nation. We acknowledge and pay our respect to First Nations communities, Elders past and present, and work towards reconciliation with, and self-determination for, the First People of the countries where we work.</em></p>
+            </div>
+        </section>
+
+        <!-- ================================================================
+             3. OUR DEDICATION
+             ================================================================ -->
+        <section class="dedication section-accent" id="dedication">
+            <div class="container">
+                <div class="grid-2col align-center">
+                    <div class="dedication-content fade-in-up">
+                        <h2>Our Dedication</h2>
+                        <h3 style="color: var(--color-dark); font-size: 1.5rem; margin-bottom: 1rem;">Redefining How Great Organisations Are Built</h3>
+                        <p>At Harambee Consulting Collective, we don't follow the old rulebook — we rewrite it. We believe organisations thrive not through control and convention, but through trust in their people.</p>
+                        <p>We're rewriting the rules of HR to create workplaces that are not only psychologically safe but also built for success. Forget ticking compliance boxes — we craft bold, pragmatic strategies that truly connect your people to your vision and drive results.</p>
+                        <p>They are powered by values of autonomy, adaptability, authenticity, and synergy — creating cultures where innovation is natural and success is shared. We focus on amplifying strengths, not fixing weaknesses — unlocking potential at every level.</p>
+                        <p><strong>We're here to partner with bold businesses ready to think differently.</strong></p>
+                        <div class="mt-4">
+                            <a href="#contact" class="btn btn-outline" style="border-color: var(--color-darker); color: var(--color-darker);">Book a Call</a>
+                        </div>
+                    </div>
+                    <div class="dedication-image fade-in-up split-delay">
+                        <img src="Monica Kander Website/Team-Photo-1.png" alt="Harambee Team Outdoors" class="rounded-img shadow-lg img-fluid">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================================================
+             4. OUR SERVICES - 4 cards grid
+             ================================================================ -->
+        <section class="services section-primary" id="services">
+            <div class="container">
+                <h2 class="text-center mb-5 fade-in-up" style="margin-bottom: 1rem;">Empowering People, Transforming Organisations</h2>
+                <p class="text-center fade-in-up" style="max-width: 800px; margin: 0 auto 3rem; opacity: 0.9;">At Harambee Consulting Collective, we partner with organisations who believe people are their greatest asset. We're redefining the way organisations are led — moving beyond outdated rules to embrace autonomy, adaptability, authenticity, and synergy.</p>
+                
+                <div class="services-grid">
+                    <!-- Card 1 -->
+                    <div class="service-card fade-in-up">
+                        <div class="service-img-wrapper">
+                            <img src="Monica Kander Website/teamwork-1.jpg" alt="Organisational Development" class="img-fluid">
+                        </div>
+                        <div class="service-content">
+                            <h3>Organisational Development</h3>
+                            <a href="#org-dev" class="btn btn-outline btn-full">Our Solutions</a>
+                            <p class="mt-4">We co-create adaptive, values-aligned cultures by strengthening leadership, aligning systems, and enabling growth. Our OD work is grounded in evidence, shaped by empathy, and built for impact.</p>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="service-card fade-in-up split-delay">
+                        <div class="service-img-wrapper">
+                            <img src="Monica Kander Website/mountains-4817766_1920.jpg" alt="Leadership Coaching" class="img-fluid">
+                        </div>
+                        <div class="service-content">
+                            <h3>Leadership Coaching</h3>
+                            <a href="#leadership" class="btn btn-outline btn-full">Our Solutions</a>
+                            <p class="mt-4">Conscious Leaders, Driving Impact. We develop leaders who lead with purpose, presence, and vision. Our coaching is grounded in neuroscience, reflective practice, and systems thinking.</p>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="service-card fade-in-up split-delay-2">
+                        <div class="service-img-wrapper">
+                            <img src="Monica Kander Website/hands.jpg" alt="People and Culture" class="img-fluid">
+                        </div>
+                        <div class="service-content">
+                            <h3>People and Culture</h3>
+                            <a href="#people" class="btn btn-outline btn-full">Our Solutions</a>
+                            <p class="mt-4">HR that Humanises Work. We partner with you to design people practices that are fair, inclusive and future-focused. From compliance to culture, we bring a strategic HR lens.</p>
+                        </div>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div class="service-card fade-in-up split-delay-3">
+                        <div class="service-img-wrapper">
+                            <img src="Monica Kander Website/20201124_144033.jpg" alt="Aboriginal Native Title Corporations" class="img-fluid">
+                        </div>
+                        <div class="service-content">
+                            <h3>Aboriginal Native Title Corporations and Start Up Business</h3>
+                            <a href="#native-title" class="btn btn-outline btn-full">Our Solutions</a>
+                            <p class="mt-4">Harambee supports First Nations businesses by providing coaching, mentorship, and access to professional networks.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Diagonal Divider Bottom -->
+            <div class="diagonal-divider-bottom" style="background-color: var(--color-dark);"></div>
+        </section>
+
+        <!-- ================================================================
+             5. ORGANISATIONAL DEVELOPMENT - detail section with 6-card grid
+             ================================================================ -->
+        <section class="service-detail section-dark" id="org-dev">
+            <div class="container relative">
+                <h2 class="mb-5 fade-in-up">Organisational Development</h2>
+                <p class="fade-in-up" style="max-width: 800px; margin-bottom: 2rem;">Empowering People, Transforming Organisations. At Harambee, we don't just design change — we ignite it. Our Organisational Development approach is bold, strategic, and deeply human — helping you evolve from the inside out by aligning people, purpose, and systems for lasting impact.</p>
+                <div class="org-dev-grid">
+                    <div class="org-card fade-in-up">
+                        <img src="Monica Kander Website/DSC1428.jpg" alt="Culture Transformation">
+                        <div class="org-card-overlay">
+                            <h4>Culture Transformation Programs</h4>
+                            <p>Drive values-led cultural transformation across your organisation.</p>
+                        </div>
+                    </div>
+                    <div class="org-card fade-in-up split-delay">
+                        <img src="Monica Kander Website/IMG_3808.jpeg" alt="Organisational Design">
+                        <div class="org-card-overlay">
+                            <h4>Organisational Design & Capability Building</h4>
+                            <p>Strengthening team dynamics and building internal capability through bespoke learning.</p>
+                        </div>
+                    </div>
+                    <div class="org-card fade-in-up split-delay-2">
+                        <img src="Harambee Consulting Collective_files/photo-1562600296-5e220e0e9798.jpeg" alt="Leadership Facilitation">
+                        <div class="org-card-overlay">
+                            <h4>Leadership Facilitation</h4>
+                            <p>Equipping leaders with the skills and insights to inspire and lead with confidence.</p>
+                        </div>
+                    </div>
+                    <div class="org-card fade-in-up split-delay-3">
+                        <img src="Monica Kander Website/IMG_3871.jpeg" alt="Diagnostic Solutions">
+                        <div class="org-card-overlay">
+                            <h4>Diagnostic Solutions for Insight-Driven Growth</h4>
+                            <p>We offer cutting-edge assessment tools including Insights Discovery, PRINT, Hogan Suite, LSI, and more.</p>
+                        </div>
+                    </div>
+                    <div class="org-card fade-in-up split-delay-3">
+                        <img src="Monica Kander Website/DSC1431.jpg" alt="Creative Innovation">
+                        <div class="org-card-overlay">
+                            <h4>Creative Innovation Workshops</h4>
+                            <p>Unlocking Innovation through Art: art-based facilitation that unlocks new thinking and deeper collaboration.</p>
+                        </div>
+                    </div>
+                    <div class="org-card fade-in-up split-delay-3">
+                        <img src="Harambee Consulting Collective_files/1b0cc699.jpeg" alt="Managing Psychosocial Risk">
+                        <div class="org-card-overlay">
+                            <h4>Managing Psychosocial Risk</h4>
+                            <p>Using the Workplace Health and Safety Act to assess and manage your risk.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Curved Divider -->
+            <div class="curved-divider-bottom" style="background-color: var(--color-accent);"></div>
+        </section>
+
+        <!-- ================================================================
+             6. LEADERSHIP COACHING - detail section
+             ================================================================ -->
+        <section class="service-detail section-accent" id="leadership">
+            <div class="container relative">
+                <div class="grid-2col align-center">
+                    <div class="service-detail-text fade-in-up">
+                        <h2>Leadership Coaching</h2>
+                        <h4 style="color: var(--color-dark);">Conscious Leaders, Driving Impact</h4>
+                        <p>At Harambee Consulting Collective, we believe that great leadership starts from within. Our Leadership Coaching programs are designed to develop conscious, emotionally intelligent leaders who can navigate complexity, lead with authenticity, and create meaningful impact.</p>
+                        <p>We work one-on-one and with leadership teams to build self-awareness, strategic thinking, and inclusive leadership behaviours. Grounded in neuroscience, systems thinking, and reflective practice, our coaching empowers leaders to:</p>
+                        <ul class="fancy-list mt-4">
+                            <li><strong>Lead with clarity and compassion</strong></li>
+                            <li><strong>Inspire high-performing, values-aligned teams</strong></li>
+                            <li><strong>Navigate change with confidence and agility</strong></li>
+                            <li><strong>Cultivate psychologically safe and inclusive environments</strong></li>
+                        </ul>
+
+                        <h4 style="color: var(--color-dark); margin-top: 2rem;">Team Coaching</h4>
+                        <p>Our Team Coaching equips teams to lead with agility, human-centred collaboration, and resilience — building cultures that thrive in a changing world. We help teams align around a shared purpose and vision, build psychological safety and trust, and drive collective results.</p>
+                        
+                        <h4 style="color: var(--color-dark); margin-top: 2rem;">Signature Offerings</h4>
+                        <ul class="fancy-list mt-2">
+                            <li>Leadership Excellence Programs</li>
+                            <li>Developing Leadership Competency Frameworks</li>
+                            <li>Leadership & Team Coaching</li>
+                            <li>Change Leadership Support</li>
+                            <li>Workshop Facilitation and Team Building</li>
+                            <li>Developing Bespoke Leadership Programs</li>
+                        </ul>
+                    </div>
+                    <div class="service-detail-images fade-in-up split-delay">
+                         <img src="Monica Kander Website/IMG_3868.jpeg" alt="Leadership Coaching" class="img-fluid rounded-img shadow-lg clip-diagonal-right">
+                    </div>
+                </div>
+            </div>
+            <div class="curved-divider-bottom" style="background-color: var(--color-primary);"></div>
+        </section>
+
+        <!-- ================================================================
+             7. PEOPLE AND CULTURE - detail section
+             ================================================================ -->
+        <section class="service-detail section-primary" id="people">
+            <div class="container relative">
+                <div class="grid-2col align-center">
+                    <div class="service-detail-images fade-in-up">
+                        <img src="Monica Kander Website/IMG_3804.jpeg" alt="People and Culture Team" class="img-fluid rounded-img shadow-lg clip-diagonal-left">
+                    </div>
+                    <div class="service-detail-text fade-in-up split-delay">
+                        <h2>People and Culture</h2>
+                        <h4>Revolutionising HR for the New World of Work</h4>
+                        <p>Traditional HR was built for a world that no longer exists. We're here to change that. At Harambee Consulting Collective, we transform HR from a compliance function into a powerful catalyst for human-centred growth, innovation, and impact.</p>
+                        <p>Our approach is unapologetically modern — rooted in real-world strategy, future-focused thinking, and a deep commitment to organisational justice and psychological safety. Our services reimagine HR to meet the demands of the future, today:</p>
+                        <ul class="fancy-list mt-4">
+                            <li><strong>Proactively Managing Psychosocial Risk:</strong> We address the real drivers of harm — from job design and workload to autonomy and workplace culture — building environments where wellbeing and performance go hand in hand.</li>
+                            <li><strong>Human-Centred Policy Creation:</strong> We craft policies that speak to people, not just processes — written in language that builds safety, inclusion, and trust, while still meeting the highest standards of compliance.</li>
+                            <li><strong>Designing Future-Ready Workplaces:</strong> We help organisations rethink flexibility, inclusion, leadership, and organisational systems to stay ahead in a rapidly shifting world.</li>
+                            <li><strong>Leadership and Culture Transformation:</strong> Through coaching and capability-building, we create leaders and teams who don't just manage change — they drive it, with courage and care.</li>
+                        </ul>
+                        <p><em>We don't just fix HR problems — we future-proof your organisation by putting people at the centre of everything you do.</em></p>
+                    </div>
+                </div>
+            </div>
+            <div class="curved-divider-bottom" style="background-color: var(--color-dark);"></div>
+        </section>
+
+        <!-- ================================================================
+             8. ABORIGINAL NATIVE TITLE CORPORATIONS AND START UP BUSINESS
+             ================================================================ -->
+        <section class="service-detail section-dark" id="native-title">
+            <div class="container relative">
+                <div class="grid-2col align-center">
+                    <div class="service-detail-text fade-in-up">
+                        <h2>Aboriginal Native Title Corporations and Start Up Business</h2>
+                        <h4>Empowering First Nations Entrepreneurs</h4>
+                        <p>At Harambee, we are committed to creating a future where First Nations businesses thrive. We recognise the enduring legacy of systemic disadvantage faced by Aboriginal and Torres Strait Islander peoples and believe that economic empowerment is key to lasting change.</p>
+                        <p>Through culturally sensitive coaching, mentorship, and access to trusted professional networks, we walk alongside entrepreneurs to build strong, sustainable businesses that honour culture, community, and country. Our focus is on strengthening business capabilities, unlocking potential, and fostering intergenerational success.</p>
+                        <p><strong>Together, we are building a powerful legacy of self-determination, resilience, and prosperity for First Nations communities across Australia.</strong></p>
+                        <div class="mt-4">
+                            <a href="https://outlook.office.com/owa/calendar/MonicaKanderBookaCoachingSession@monicakander.com/bookings/" target="_blank" class="btn btn-primary">Find Out More</a>
+                        </div>
+                    </div>
+                    <div class="service-detail-images fade-in-up split-delay">
+                         <img src="Monica Kander Website/20201124_144033.jpg" alt="Aboriginal Native Title" class="img-fluid rounded-img shadow-lg clip-diagonal-right">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================================================
+             9. TIMELINE - Why Choose Harambee?
+             ================================================================ -->
+        <section class="timeline-section section-primary" id="why-choose">
+            <div class="container relative text-center">
+                <h2 class="mb-5 fade-in-up">Why Choose Harambee?</h2>
+                
+                <div class="timeline">
+                    <div class="timeline-item left fade-in-up">
+                        <div class="timeline-content">
+                            <h3>Human-Centred Approach</h3>
+                            <p>We believe that organisations thrive when people feel safe, valued, and empowered. We place humanity at the centre of every strategy.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item right fade-in-up split-delay">
+                        <div class="timeline-content">
+                            <h3>Bespoke Solutions</h3>
+                            <p>No off-the-shelf programs. Everything we do is tailored to your unique context and challenges. Our method is participatory, strengths-based, and tailored.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item left fade-in-up split-delay-2">
+                        <div class="timeline-content">
+                            <h3>Evidence-Based</h3>
+                            <p>Our methodologies are grounded in the latest research in organisational psychology, neuroscience, and human resources.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item right fade-in-up split-delay-3">
+                        <div class="timeline-content">
+                            <h3>Sustainable Impact</h3>
+                            <p>We don't just solve immediate problems; we build internal capability so you can continue to thrive long after our engagement ends.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================================================
+             10. BOOKING - Coming Soon / CTA
+             ================================================================ -->
+        <section class="booking-soon section-accent text-center" id="booking">
+            <div class="container fade-in-up">
+                <h2 style="color: var(--color-darker); margin-bottom: 1rem;">Let's create something meaningful — together.</h2>
+                <p style="color: var(--color-darker); margin-bottom: 2rem; font-size: 1.1rem;">If you're ready to lead differently and build a thriving workplace, we're here to walk alongside you.</p>
+                <a href="https://outlook.office.com/owa/calendar/MonicaKanderBookaCoachingSession@monicakander.com/bookings/" target="_blank" class="btn btn-primary" style="background-color: var(--color-darker); color: var(--color-accent); font-size: 1.2rem; padding: 15px 40px;">Book a 45-Minute Consultation</a>
+            </div>
+        </section>
+
+        <!-- ================================================================
+             11. ABOUT US - with all 4 subsections
+             ================================================================ -->
+        <section class="about-us section-off-white" id="about">
+            <div class="container">
+                <h2 class="text-center mb-5 fade-in-up" style="color: var(--color-primary-dark);">About Us</h2>
+                <div class="grid-2col align-center">
+                    <div class="about-content fade-in-up">
+                        <h3 style="color: var(--color-accent);">HARNESSING THE POWER OF WE</h3>
+                        <p style="color: var(--color-dark);">At Harambee, which means "pull together" in Swahili, we draw our strength from collaboration and collective effort. Our core philosophy relies on uniting diverse talents and perspectives to achieve extraordinary outcomes.</p>
+                        
+                        <h3 style="color: var(--color-accent); margin-top: 2rem;">INDEPENDENCE AT SCALE</h3>
+                        <p style="color: var(--color-dark);">We bring the agility and personalised touch of an independent consultancy, paired with the capacity to deliver large-scale, enterprise-wide transformations.</p>
+                        
+                        <h3 style="color: var(--color-accent); margin-top: 2rem;">OUR PURPOSE</h3>
+                        <p style="color: var(--color-dark);">Our purpose is to revolutionise workplaces by placing humanity at the centre of every strategy. Through strategic HR consulting, leadership and team development and coaching, we are helping future-focused organisations design workplaces that are dynamic, resilient, and unmistakably human.</p>
+
+                        <h3 style="color: var(--color-accent); margin-top: 2rem;">THE VALUE WE BRING</h3>
+                        <p style="color: var(--color-dark);">The value we bring is measured not just in compliance and efficiency, but in the sustained growth, innovation, and well-being of your people. With deep expertise and a relentless commitment to your success, we help you build workplaces that aren't just surviving the future — they're shaping it.</p>
+                    </div>
+                    <div class="about-images fade-in-up split-delay">
+                        <div class="image-stack">
+                            <img src="Monica Kander Website/IMG_3812.jpeg" alt="About Team 1" class="img-fluid rounded-img shadow-lg img-back">
+                            <img src="Monica Kander Website/IMG_3813.jpeg" alt="About Team 2" class="img-fluid rounded-img shadow-lg img-front">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================================================
+             12. MEET THE TEAM
+             ================================================================ -->
+        <section class="team section-dark relative" id="team">
+            <div class="curved-divider-top" style="background-color: var(--color-off-white);"></div>
+            <div class="container pt-huge">
+                <h2 class="text-center mb-5 fade-in-up">Meet the Team</h2>
+                <div class="team-5-grid">
+                    
+                    <div class="team-card fade-in-up">
+                        <div class="team-img-wrapper">
+                            <img src="Monica Kander Website/teamwork-scaled.jpg" alt="Mabel Abatania" class="img-fluid">
+                        </div>
+                        <div class="team-content text-center">
+                            <h3>Mabel Abatania</h3>
+                            <p class="role">Inclusion & Diversity</p>
+                            <a href="javascript:void(0)" onclick="openBio('mabel')" class="btn btn-outline" style="padding: 5px 15px; border-color: var(--color-light); color: var(--color-light); font-size: 0.8rem; margin-top: 5px;">Read Bio</a>
+                        </div>
+                    </div>
+
+                    <div class="team-card fade-in-up split-delay">
+                        <div class="team-img-wrapper">
+                            <img src="Harambee Consulting Collective_files/1bK4fspH77jY4MafAKLGEu0mzMrjwv6AfNCIylERCdRzD4CQnAsHBnFWjpdhv5e0.jpeg" alt="Dr Vish Ramakonar" class="img-fluid">
+                        </div>
+                        <div class="team-content text-center">
+                            <h3>Dr. Vish Ramakonar</h3>
+                            <p class="role">Consultant & Lecturer</p>
+                            <a href="javascript:void(0)" onclick="openBio('vish')" class="btn btn-outline" style="padding: 5px 15px; border-color: var(--color-light); color: var(--color-light); font-size: 0.8rem; margin-top: 5px;">Read Bio</a>
+                        </div>
+                    </div>
+
+                    <div class="team-card center-leader fade-in-up split-delay-2">
+                        <div class="team-img-wrapper">
+                            <img src="Monica Kander Website/MK-PIc.jpg" alt="Monica Kander" class="img-fluid">
+                        </div>
+                        <div class="team-content text-center">
+                            <h3>Monica Kander</h3>
+                            <p class="role">Founder & Principal Director</p>
+                            <a href="javascript:void(0)" onclick="openBio('monica')" class="btn btn-primary" style="padding: 8px 30px; margin-top: 10px;">Read Bio</a>
+                        </div>
+                    </div>
+
+                    <div class="team-card fade-in-up split-delay-3">
+                        <div class="team-img-wrapper">
+                            <img src="Dr Nancy.webp" alt="Dr Nancy Bonfiglio-Pavisich" class="img-fluid">
+                        </div>
+                        <div class="team-content text-center">
+                            <h3>Dr Nancy Bonfiglio</h3>
+                            <p class="role">Leadership Consultant</p>
+                            <a href="javascript:void(0)" onclick="openBio('nancy')" class="btn btn-outline" style="padding: 5px 15px; border-color: var(--color-light); color: var(--color-light); font-size: 0.8rem; margin-top: 5px;">Read Bio</a>
+                        </div>
+                    </div>
+
+                    <div class="team-card fade-in-up split-delay-3">
+                        <div class="team-img-wrapper">
+                            <img src="Monica Kander Website/Michaela.jpg" alt="Michaela Minogue" class="img-fluid">
+                        </div>
+                        <div class="team-content text-center">
+                            <h3>Michaela Minogue</h3>
+                            <p class="role">Senior Consultant</p>
+                            <a href="javascript:void(0)" onclick="openBio('michaela')" class="btn btn-outline" style="padding: 5px 15px; border-color: var(--color-light); color: var(--color-light); font-size: 0.8rem; margin-top: 5px;">Read Bio</a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================================================
+             13. ANOTHER TRUSTED BY LEADING COMPANIES CAROUSEL
+             ================================================================ -->
+        <section class="trusted" style="padding-top: 40px;">
+            <div class="marquee-container">
+                <div class="marquee-content" style="animation-direction: reverse;">
+                    <img src="Monica Kander Website/AHRI.png" alt="AHRI">
+                    <img src="Monica Kander Website/HG.png" alt="HG">
+                    <img src="Monica Kander Website/TLCG.png" alt="TLCG">
+                    <img src="Monica Kander Website/Wonbon.png" alt="Wonbon">
+                    <img src="Monica Kander Website/AHRI.png" alt="AHRI">
+                    <img src="Monica Kander Website/HG.png" alt="HG">
+                    <img src="Monica Kander Website/TLCG.png" alt="TLCG">
+                    <img src="Monica Kander Website/Wonbon.png" alt="Wonbon">
+                    <img src="Monica Kander Website/AHRI.png" alt="AHRI">
+                    <img src="Monica Kander Website/HG.png" alt="HG">
+                    <img src="Monica Kander Website/TLCG.png" alt="TLCG">
+                    <img src="Monica Kander Website/Wonbon.png" alt="Wonbon">
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================================================
+             14. CONTACT OUR TEAM (form) + Newsletter Subscribe
+             ================================================================ -->
+        <section class="contact section-primary" id="contact">
+            <div class="container">
+                <h2 class="text-center mb-5 fade-in-up" style="color: var(--color-accent);">Connect With Us</h2>
+                <div class="grid-2col align-center">
+                    <div class="contact-info fade-in-up">
+                        <h3 style="color: var(--color-accent); margin-bottom: 1rem;">Contact Our Team</h3>
+                        <p style="font-size: 1.1rem; margin-bottom: 1.5rem;">If you're ready to lead differently and build a thriving workplace, we're here to walk alongside you.</p>
+                        
+                        <div class="contact-details mt-4">
+                            <p><i class="fas fa-envelope"></i> admin@harambeeco.org</p>
+                            <p><i class="fas fa-map-marker-alt"></i> Perth, Western Australia</p>
+                        </div>
+
+                        <div style="margin-top: 2rem; padding-top: 2rem; border-top: 1px solid rgba(255,255,255,0.15);">
+                            <h4 style="color: var(--color-accent); margin-bottom: 0.5rem;">Join Our Leaders' List</h4>
+                            <p style="font-size: 0.95rem; opacity: 0.9;">We promise no spam. Ever. Just great news, helpful tips, practical tools and nifty tricks, from our years of creating trusted leaders and trusting teams (early bird access to all our offers, too).</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-form-wrapper fade-in-up split-delay">
+                        <form class="contact-form">
+                            <div class="form-group">
+                                <label for="contact-name">Name</label>
+                                <input type="text" id="contact-name" class="form-control" placeholder="Your Name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="contact-email">Email</label>
+                                <input type="email" id="contact-email" class="form-control" placeholder="Your Email Address" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="contact-phone">Phone</label>
+                                <input type="tel" id="contact-phone" class="form-control" placeholder="Your Phone Number">
+                            </div>
+                            <div class="form-group">
+                                <label for="contact-message">Message</label>
+                                <textarea id="contact-message" class="form-control" rows="5" placeholder="How can we help you?" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================================================
+             15. MAP
+             ================================================================ -->
+        <section class="map-section" id="map">
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d216481.46645727566!2d115.72614079453125!3d-31.953063!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2a32966cdb47733d%3A0x304f0b535df55d0!2sPerth%20WA!5e0!3m2!1sen!2sau!4v1711076000000!5m2!1sen!2sau"
+                width="100%" 
+                height="400" 
+                style="border:0; display: block;" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Harambee Consulting Collective Location - Perth, Western Australia">
+            </iframe>
+        </section>
+
+    </main>
+
+    <!-- ================================================================
+         16. FOOTER
+         ================================================================ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img src="Monica Kander Website/Harambee_Logo_white.png" alt="Harambee Logo" class="footer-logo">
+                    <p class="mt-4" style="opacity: 0.8; max-width: 400px; font-size: 0.95rem;">Harambee is a Perth-based management consultancy with a global reach. We partner with organisations to co-create adaptive, values-driven cultures by strengthening leadership, aligning systems, and driving sustainable growth — our work is designed for impact, transforming potential into performance across your organisation.</p>
+                    <p class="mt-4" style="opacity: 0.7; font-size: 0.85rem;">We collaborate with businesses across diverse industries, including Government, Mining Resources, Energy, Not-for-Profit, Aboriginal Corporations and Communities, and more.</p>
+                </div>
+                <div class="footer-links">
+                    <h4 style="color: var(--color-accent); margin-bottom: 1.5rem;">Site Navigation</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#services">Our Solutions</a></li>
+                        <li><a href="#why-choose">Why Choose Us</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#team">Our Team</a></li>
+                        <li><a href="#contact">Connect With Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-ack">
+                    <h4 style="color: var(--color-accent); margin-bottom: 1.5rem;">Acknowledgement of Country</h4>
+                    <p style="opacity: 0.8; font-size: 0.85rem; line-height: 1.8;">Harambee acknowledges the Traditional Custodians of the land on which we work and gather, paying our respects to their Elders past and present. We honour the enduring wisdom, resilience, and contributions of First Nations peoples, who have cared for and shaped these lands for countless generations. Their knowledge, culture, and insights continue to enrich our community, inspiring us to work together towards a future of shared respect, opportunity, and understanding.</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Harambee Consulting Collective. All Rights Reserved.</p>
+                <div class="footer-socials">
+                    <a href="https://linkedin.com" target="_blank"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bio Modal Overlay -->
+    <div id="bioModal" class="modal-overlay">
+        <div class="modal-content">
+            <button class="close-modal" aria-label="Close modal">&times;</button>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
